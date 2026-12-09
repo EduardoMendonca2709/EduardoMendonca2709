@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="84" viewBox="0 0 860 84" role="img" aria-label="Obrigado pela visita! Novos projetos de dados chegando em breve.">
+<style>
+  .s { font-family: 'Segoe UI','Helvetica Neue','Inter',Arial,sans-serif; }
+  .m { font-family: 'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace; }
+  .fade { opacity: 0; animation: fade .9s ease forwards; }
+  @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
+.cur { animation: blink 1s steps(1) infinite; } @keyframes blink { 50% { opacity: 0; } }</style>
+<rect x="0.5" y="0.5" width="859" height="83" rx="14" fill="#0d1424" stroke="#1c2742"/><text x="430.0" y="38" text-anchor="middle" class="m" font-size="14" fill="#c9d1e3" xml:space="preserve"><tspan fill="#8ab4f8">SELECT</tspan> 'obrigado pela visita!' <tspan fill="#8ab4f8">AS</tspan> mensagem;</text><rect x="615" y="25" width="8" height="17" fill="#8ab4f8" class="cur"/><text x="430.0" y="62" text-anchor="middle" class="s" font-size="12.5" fill="#8a97b8">Novos projetos de dados chegando em breve · aberto a feedback e conversas</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="42" viewBox="0 0 150 42" role="img" aria-label="Portfólio">
+<style>
+  .s { font-family: 'Segoe UI','Helvetica Neue','Inter',Arial,sans-serif; }
+  .m { font-family: 'JetBrains Mono','Cascadia Code',Consolas,'DejaVu Sans Mono',monospace; }
+  .fade { opacity: 0; animation: fade .9s ease forwards; }
+  @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; } }
+</style>
+<rect x="0.5" y="0.5" width="149" height="41" rx="10" fill="#8ab4f8" stroke="#8ab4f8"/><text x="75.0" y="26.5" text-anchor="middle" class="s" font-size="14.5" font-weight="600" fill="#06101f">Portfólio ↗</text>
+</svg>
