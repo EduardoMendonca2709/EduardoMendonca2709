@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="40" viewBox="0 0 160 40" role="img" aria-label="Repositórios">
+<style>
+  .s { font-family: 'Segoe UI','Segoe UI Web',Helvetica,Arial,sans-serif; }
+  .load { animation: load 2.6s ease-in-out infinite; transform-origin: left; }
+  @keyframes load { 0% { transform: scaleX(0); opacity: 1; } 70% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
+  .live { animation: live 1.6s ease-in-out infinite; } @keyframes live { 50% { opacity: .25; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<defs><filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#000" flood-opacity=".10"/></filter></defs>
+<rect x="0.5" y="0.5" width="159" height="39" rx="6" fill="#ffffff" stroke="#c8c6c4"/><text x="80.0" y="25.5" class="s" font-size="14" font-weight="600" fill="#12239e" text-anchor="middle">Repositórios →</text>
+</svg>
